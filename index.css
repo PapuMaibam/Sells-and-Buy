@@ -1,0 +1,125 @@
+ /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Arial", sans-serif;
+      }
+
+      body {
+        background-color: #f4f4f9;
+        color: #333;
+      }
+
+      /* Header */
+      header {
+        background: linear-gradient(to right, #e549e5, #7945db);
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .nav {
+        display: flex;
+        padding: 10px;
+        align-items: center;
+        padding-left: 370px;
+        gap: 4rem;
+        background-color: lightgrey;
+      }
+      .nav i {
+        cursor: pointer;
+      }
+
+      /* Gallery Section */
+      .gallery-section {
+        padding: 40px 0;
+      }
+
+      .gallery-section h2 {
+        text-align: center;
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+        color: #1f2937;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 10px;
+      }
+
+      /* Art Card */
+      .art-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+      }
+
+      .art-card img {
+        width: 100%;
+        height: 400px;
+        display: block;
+        transition: transform 0.3s;
+      }
+
+      .art-card:hover img {
+        transform: scale(1.1);
+      }
+
+      .art-info {
+        position: absolute;
+        bottom: 0;
+        background: rgba(31, 41, 55, 0.8);
+        color: #fff;
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+        transform: translateY(100%);
+        transition: transform 0.3s;
+      }
+
+      .art-card:hover .art-info {
+        transform: translateY(0);
+      }
+
+      .art-info h3 {
+        margin-bottom: 5px;
+        font-size: 1.1rem;
+      }
+
+      .art-info p {
+        font-size: 0.9rem;
+      }
+
+      button {
+        height: 20px;
+        border: none;
+        border-radius: 4px;
+        background: linear-gradient(to top, #5a40ed, #7b32b7);
+      }
+      /* Footer */
+      footer {
+        background-color: #1f2937;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .gallery-grid {
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+      }
